@@ -9,6 +9,8 @@ Object >> gtActionCopyObjectInspectFor: anAction [
 		icon: BrGlamorousVectorIcons clipboard;
 		tooltip: 'Copy object reference';
 		menuItemGroup: BrMenuItemGroupConfiguration editing;
-		action: [ :aButton |
-			Clipboard clipboardText: (GtObjectClipboard default addNewObject: self) ]
+		action: [ :aButton | 
+			Clipboard
+				clipboardText: 'GtObjectClipboard default objectAt: '
+						, (GtObjectClipboard default addNewObject: self) storeString ]
 ]
